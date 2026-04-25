@@ -1,0 +1,23 @@
+ import tkinter
+import webbrowser
+
+count = 0
+
+ventana = tkinter.Tk()
+ventana.config(bg="red")
+
+def click():
+    global count
+    count += 1
+    lebel.config(text=count)
+
+lebel = tkinter.Label(ventana,
+                      text=count)
+
+lebel.pack()    
+
+boton = tkinter.Button(ventana,
+                       text="click me", command=click)
+boton.pack()
+tkinter.mainloop()
+
